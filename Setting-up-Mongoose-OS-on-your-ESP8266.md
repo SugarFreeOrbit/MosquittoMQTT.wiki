@@ -6,4 +6,4 @@
 6. Select the serial port associated with the device and select ESP8266 from the dropdown menu.
 7. Fill your wifi information.
 8. Click Connect.
-9. After the process is finished the blue LED on your board should flash.
+9. When the process is finished the blue LED on your board should flash.
