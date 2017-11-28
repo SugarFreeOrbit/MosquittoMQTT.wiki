@@ -3,4 +3,4 @@
 3. Connect the green wire with the pin which you mignt want to use later for reading the tachometric control.
 4. Connect the last wire with the pin that you want to use for sending the PWM signal.
 5. You need to add the PWM library to your Mongoose OS project and include it in the beggining of init.js
-6. Now to control the PWN you simply use the following ```javascript PWM.set(PIN_NUMBER, FREQUENCY, DUTY)```
+6. Now to control the PWN you simply use the following ```PWM.set(PIN_NUMBER, FREQUENCY, DUTY)```
